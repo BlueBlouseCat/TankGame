@@ -874,6 +874,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tower1
       objectReference: {fileID: 0}
+    - target: {fileID: 3859111562242623732, guid: d4d015f1c1a19bc4095cdd16c9c39a32, type: 3}
+      propertyPath: m_TagString
+      value: Monster
+      objectReference: {fileID: 0}
     - target: {fileID: 7123258658686505197, guid: d4d015f1c1a19bc4095cdd16c9c39a32, type: 3}
       propertyPath: m_LocalPosition.x
       value: -28.280033
@@ -2461,6 +2465,10 @@ PrefabInstance:
     - target: {fileID: 95350062215683505, guid: 99c07a99a274a374dbae22d4c6c89db7, type: 3}
       propertyPath: m_Name
       value: Tower2
+      objectReference: {fileID: 0}
+    - target: {fileID: 95350062215683505, guid: 99c07a99a274a374dbae22d4c6c89db7, type: 3}
+      propertyPath: m_TagString
+      value: Monster
       objectReference: {fileID: 0}
     - target: {fileID: 958555406497959456, guid: 99c07a99a274a374dbae22d4c6c89db7, type: 3}
       propertyPath: m_LocalPosition.x
