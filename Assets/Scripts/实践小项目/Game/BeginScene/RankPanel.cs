@@ -47,7 +47,7 @@ public class RankPanel : BasePanel<RankPanel>
             //名字
             labName[i].content.text = list[i].name;
             //分数
-            labScore[i].content.text = list[i].name.ToString();
+            labScore[i].content.text = list[i].score.ToString();
             //时间 存储的时间单位是s
             //把秒数 转换成 时 分 秒
             int time = (int)list[i].time;

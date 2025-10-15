@@ -54,7 +54,12 @@ public class PlayerObj : TankBaseObj
 
     public override void Dead()
     {
-        base.Dead();
+        //这里 不执行 父类的死亡 因为 玩家坦克 摄像机是他的子对象 如果执行父类死亡
+        //会把玩家坦克从场景上移除 那么就间接的移除了摄像机
+        //base.Dead();
+        //处理失败逻辑 显示失败面板即可
+        Time.timeScale = 0;
+        LosePanel.Instance.ShowMe();
     }
 
     public override void Wound(TankBaseObj other)
